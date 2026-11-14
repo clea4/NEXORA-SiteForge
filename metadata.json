@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA SiteForge™",
+  "description": "AI-powered website builder SaaS platform. Imagine it, forge it, launch it with editable responsive layouts, structured design schemas, and instant export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
